@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Discover Bali | TravelEase</title>
+
+    <link rel="stylesheet" href="/static/styles.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f8fc;
+            color: #333;
+        }
+
+        /* NAVBAR */
+
+        nav {
+            background: #0077b6;
+            padding: 18px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        nav h2 {
+            color: white;
+            font-size: 27px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 8px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* HERO SECTION */
+
+        .hero {
+            height: 380px;
+            background:
+                linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)),
+                url("https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=1600");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 52px;
+            margin-bottom: 18px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            line-height: 1.6;
+        }
+
+        /* CONTAINER */
+
+        .container {
+            max-width: 1200px;
+            margin: 45px auto;
+            padding: 0 20px;
+        }
+
+        /* SECTION HEADINGS */
+
+        .section-title {
+            text-align: center;
+            color: #0077b6;
+            font-size: 32px;
+            margin-bottom: 30px;
+        }
+
+        /* ABOUT BALI */
+
+        .about {
+            text-align: center;
+            max-width: 900px;
+            margin: auto;
+            line-height: 1.8;
+            font-size: 17px;
+            color: #666;
+        }
+
+        /* ATTRACTIONS */
+
+        .attraction-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        .attraction-card {
+            background: white;
+            border-radius: 13px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,.1);
+            transition: .3s;
+        }
+
+        .attraction-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 22px rgba(0,0,0,.15);
+        }
+
+        .attraction-card img {
+            width: 100%;
+            height: 210px;
+            object-fit: cover;
+        }
+
+        .attraction-content {
+            padding: 20px;
+        }
+
+        .attraction-content h3 {
+            color: #0077b6;
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+
+        .attraction-content p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* INFORMATION */
+
+        .info-box {
+            background: white;
+            padding: 30px;
+            border-radius: 13px;
+            box-shadow: 0 4px 15px rgba(0,0,0,.1);
+            text-align: center;
+        }
+
+        .info-box p {
+            color: #666;
+            line-height: 1.8;
+            font-size: 17px;
+        }
+
+        /* TRAVEL COST */
+
+        .travel-cost {
+            background: #f5f8fc;
+        }
+
+        .cost-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        .cost-card {
+            background: white;
+            padding: 35px 20px;
+            text-align: center;
+            border-radius: 13px;
+            box-shadow: 0 4px 15px rgba(0,0,0,.1);
+            transition: .3s;
+            border-top: 5px solid #0077b6;
+        }
+
+        .cost-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 22px rgba(0,0,0,.15);
+        }
+
+        .cost-card h3 {
+            color: #0077b6;
+            font-size: 23px;
+            margin-bottom: 20px;
+        }
+
+        .cost-card h2 {
+            color: #333;
+            font-size: 24px;
+            margin: 15px 0;
+        }
+
+        .cost-card p {
+            color: #666;
+            margin-top: 12px;
+        }
+
+        /* BOOKING BUTTONS */
+
+        .booking-buttons {
+            text-align: center;
+            margin: 45px 0;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 22px;
+            background: #0077b6;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            margin: 8px;
+            transition: .3s;
+        }
+
+        .btn:hover {
+            background: #023e8a;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #023e8a;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 50px;
+        }
+
+        footer h3 {
+            margin-bottom: 10px;
+        }
+
+        footer p {
+            margin: 8px;
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media(max-width: 600px) {
+
+            nav {
+                justify-content: center;
+                gap: 12px;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            .section-title {
+                font-size: 26px;
+            }
+
+            .cost-card h2 {
+                font-size: 21px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav>
+
+        <h2>TravelEase</h2>
+
+        <div>
+            <a href="/">Home</a>
+            <a href="/destinations">Destinations</a>
+            <a href="/packages">Packages</a>
+            <a href="/hotels">Hotels</a>
+            <a href="/contact">Contact</a>
+        </div>
+
+    </nav>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero">
+
+        <div>
+
+            <h1>Discover Bali</h1>
+
+            <p>
+                Experience tropical beaches, beautiful temples,
+                green rice terraces and peaceful island holidays.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT BALI -->
+
+    <section class="container">
+
+        <h2 class="section-title">About Bali</h2>
+
+        <div class="about">
+
+            <p>
+                Bali is a beautiful Indonesian island famous for its
+                tropical beaches, green rice terraces, traditional
+                temples and unique cultural experiences.
+            </p>
+
+            <br>
+
+            <p>
+                Whether you enjoy beach holidays, adventure, nature,
+                shopping or cultural exploration, Bali offers an
+                unforgettable travel experience.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- TOP ATTRACTIONS -->
+
+    <section class="container">
+
+        <h2 class="section-title">Top Attractions in Bali</h2>
+
+        <div class="attraction-grid">
+
+            <div class="attraction-card">
+
+                <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600"
+                     alt="Ubud Bali">
+
+                <div class="attraction-content">
+
+                    <h3>1. Ubud</h3>
+
+                    <p>
+                        Explore traditional Balinese culture,
+                        art markets and beautiful green landscapes.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="attraction-card">
+
+                <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?w=600"
+                     alt="Tanah Lot Temple">
+
+                <div class="attraction-content">
+
+                    <h3>2. Tanah Lot Temple</h3>
+
+                    <p>
+                        Visit the famous sea temple and enjoy
+                        beautiful ocean sunsets.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="attraction-card">
+
+                <img src="https://images.unsplash.com/photo-1516467508483-a7212febe31a?w=600"
+                     alt="Rice Terraces">
+
+                <div class="attraction-content">
+
+                    <h3>3. Tegallalang Rice Terraces</h3>
+
+                    <p>
+                        Discover beautiful green rice fields
+                        and stunning natural scenery.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="attraction-card">
+
+                <img src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?w=600"
+                     alt="Kuta Beach">
+
+                <div class="attraction-content">
+
+                    <h3>4. Kuta Beach</h3>
+
+                    <p>
+                        Enjoy sandy beaches, surfing and
+                        exciting seaside activities.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="attraction-card">
+
+                <img src="https://images.unsplash.com/photo-1516690561799-46d8f74f9abf?w=600"
+                     alt="Nusa Penida">
+
+                <div class="attraction-content">
+
+                    <h3>5. Nusa Penida</h3>
+
+                    <p>
+                        Explore dramatic cliffs, clear waters
+                        and beautiful beaches.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="attraction-card">
+
+                <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?w=600"
+                     alt="Uluwatu Temple">
+
+                <div class="attraction-content">
+
+                    <h3>6. Uluwatu Temple</h3>
+
+                    <p>
+                        Experience a beautiful cliffside temple
+                        and traditional sunset performances.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- BEST TIME TO VISIT -->
+
+    <section class="container">
+
+        <div class="info-box">
+
+            <h2 class="section-title">Best Time to Visit</h2>
+
+            <p>
+                April to October is generally the dry season in Bali
+                and is popular for beaches, sightseeing and outdoor
+                activities.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ESTIMATED TRAVEL COST -->
+
+    <section class="container travel-cost">
+
+        <h2 class="section-title">Estimated Travel Cost</h2>
+
+        <div class="cost-container">
+
+            <div class="cost-card">
+
+                <h3>Budget</h3>
+
+                <h2>₹1,50,000 – ₹1,90,000</h2>
+
+                <p>Per Person</p>
+
+            </div>
+
+
+            <div class="cost-card">
+
+                <h3>Mid-range</h3>
+
+                <h2>₹1,90,000 – ₹2,80,000</h2>
+
+                <p>Per Person</p>
+
+            </div>
+
+
+            <div class="cost-card">
+
+                <h3>Luxury</h3>
+
+                <h2>₹2,80,000+</h2>
+
+                <p>Per Person</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- BOOKING BUTTONS -->
+
+    <section class="booking-buttons">
+
+        <a href="/register" class="btn">
+            Book Your Bali Trip
+        </a>
+
+        <a href="/destinations" class="btn">
+            ← Back to Destinations
+        </a>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h3>TravelEase</h3>
+
+        <p>Your Journey, Our Passion!</p>
+
+        <p>© 2026 TravelEase. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+
+</html>

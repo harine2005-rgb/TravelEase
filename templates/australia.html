@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover Australia | TravelEase</title>
+
+    <link rel="stylesheet" href="/static/styles.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f8fc;
+            color: #333;
+        }
+
+        nav {
+            background: #0077b6;
+            padding: 18px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        nav h2 {
+            color: white;
+            margin: 0;
+            font-size: 27px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 8px;
+        }
+
+        .hero {
+            height: 450px;
+            background:
+                linear-gradient(rgba(0,0,0,.48), rgba(0,0,0,.48)),
+                url("https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?w=1600");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 20px;
+        }
+
+        .container {
+            max-width: 1150px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .section {
+            background: white;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0,0,0,.08);
+        }
+
+        .section h2 {
+            color: #0077b6;
+            margin-top: 0;
+        }
+
+        .attractions {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 3px 12px rgba(0,0,0,.1);
+            transition: .3s;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card h3 {
+            color: #0077b6;
+        }
+
+        .cost-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .cost-card {
+            background: #e5f6ff;
+            padding: 25px;
+            text-align: center;
+            border-radius: 10px;
+            border-bottom: 5px solid #0077b6;
+        }
+
+        .cost-card h3 {
+            color: #0077b6;
+        }
+
+        .cost-card h2 {
+            color: #023e8a;
+        }
+
+        .buttons {
+            text-align: center;
+            margin: 40px 0;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #0077b6;
+            color: white;
+            padding: 14px 25px;
+            text-decoration: none;
+            border-radius: 6px;
+            margin: 8px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #023e8a;
+        }
+
+        footer {
+            background: #023e8a;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        @media(max-width: 600px) {
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            nav {
+                justify-content: center;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <h2>TravelEase</h2>
+
+        <div>
+            <a href="/">Home</a>
+            <a href="/destinations">Destinations</a>
+            <a href="/packages">Packages</a>
+            <a href="/hotels">Hotels</a>
+            <a href="/contact">Contact</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div>
+            <h1>Discover Australia</h1>
+            <p>Explore beautiful beaches, amazing wildlife and iconic Australian landmarks.</p>
+        </div>
+    </section>
+
+    <div class="container">
+
+        <section class="section">
+            <h2>About Australia</h2>
+
+            <p>
+                Australia is a beautiful country known for its stunning beaches,
+                unique wildlife, modern cities and natural wonders.
+            </p>
+
+            <p>
+                From the famous Sydney Opera House to the Great Barrier Reef
+                and the beautiful landscapes of Melbourne, Australia offers
+                unforgettable experiences for every traveller.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>Top Attractions in Australia</h2>
+
+            <div class="attractions">
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?w=800"
+                         alt="Sydney Opera House">
+                    <div class="card-content">
+                        <h3>1. Sydney Opera House</h3>
+                        <p>Visit Australia's famous architectural landmark located near Sydney Harbour.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1523482580672-f109ba8cb9be?w=800"
+                         alt="Great Barrier Reef">
+                    <div class="card-content">
+                        <h3>2. Great Barrier Reef</h3>
+                        <p>Discover colourful marine life and enjoy unforgettable snorkelling experiences.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1514395462725-fb4566210144?w=800"
+                         alt="Melbourne">
+                    <div class="card-content">
+                        <h3>3. Melbourne</h3>
+                        <p>Explore Melbourne's beautiful streets, cafés, art and cultural attractions.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1524293581917-878a6d017c71?w=800"
+                         alt="Gold Coast">
+                    <div class="card-content">
+                        <h3>4. Gold Coast</h3>
+                        <p>Enjoy golden beaches, exciting theme parks and beautiful coastal views.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800"
+                         alt="Uluru">
+                    <div class="card-content">
+                        <h3>5. Uluru</h3>
+                        <p>Experience Australia's famous red rock formation and its surrounding desert landscape.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?w=800"
+                         alt="Blue Mountains">
+                    <div class="card-content">
+                        <h3>6. Blue Mountains</h3>
+                        <p>Discover beautiful mountain scenery, forests, waterfalls and walking trails.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Best Time to Visit Australia</h2>
+
+            <p>
+                September to November and March to May are popular periods
+                to visit many parts of Australia.
+            </p>
+
+            <p>
+                Australia has different climates across its regions, so
+                the best travel season depends on the places you plan to visit.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>Estimated Travel Cost</h2>
+
+            <p>Approximate cost per person for a 7-day trip from India.</p>
+
+            <div class="cost-container">
+
+                <div class="cost-card">
+                    <h3>Budget</h3>
+                    <h2>₹80,000 – ₹1,10,000</h2>
+                    <p>Per Person</p>
+                </div>
+
+                <div class="cost-card">
+                    <h3>Mid-range</h3>
+                    <h2>₹1,10,000 – ₹1,60,000</h2>
+                    <p>Per Person</p>
+                </div>
+
+                <div class="cost-card">
+                    <h3>Luxury</h3>
+                    <h2>₹1,60,000+</h2>
+                    <p>Per Person</p>
+                </div>
+
+            </div>
+
+            <p>
+                Actual costs depend on flights, accommodation, travel dates,
+                food and activities.
+            </p>
+        </section>
+
+        <div class="buttons">
+            <a href="/register" class="btn">Book Your Trip</a>
+            <a href="/destinations" class="btn">Back to Destinations</a>
+        </div>
+
+    </div>
+
+    <footer>
+        <h3>TravelEase</h3>
+        <p>Your Journey, Our Passion!</p>
+        <p>© 2026 TravelEase. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

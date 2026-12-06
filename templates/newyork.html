@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover New York | TravelEase</title>
+
+    <link rel="stylesheet" href="/static/styles.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f8fc;
+            color: #333;
+        }
+
+        nav {
+            background: #0077b6;
+            padding: 18px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        nav h2 {
+            color: white;
+            margin: 0;
+            font-size: 27px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 8px;
+        }
+
+        .hero {
+            height: 450px;
+            background:
+                linear-gradient(rgba(0,0,0,.48), rgba(0,0,0,.48)),
+                url("https://images.unsplash.com/photo-1496588152823-86ff7695e68f?w=1600");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 20px;
+        }
+
+        .container {
+            max-width: 1150px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .section {
+            background: white;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0,0,0,.08);
+        }
+
+        .section h2 {
+            color: #0077b6;
+            margin-top: 0;
+        }
+
+        .attractions {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 3px 12px rgba(0,0,0,.1);
+            transition: .3s;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card h3 {
+            color: #0077b6;
+        }
+
+        .cost-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .cost-card {
+            background: #e5f6ff;
+            padding: 25px;
+            text-align: center;
+            border-radius: 10px;
+            border-bottom: 5px solid #0077b6;
+        }
+
+        .cost-card h3 {
+            color: #0077b6;
+        }
+
+        .cost-card h2 {
+            color: #023e8a;
+        }
+
+        .buttons {
+            text-align: center;
+            margin: 40px 0;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #0077b6;
+            color: white;
+            padding: 14px 25px;
+            text-decoration: none;
+            border-radius: 6px;
+            margin: 8px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #023e8a;
+        }
+
+        footer {
+            background: #023e8a;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        @media(max-width: 600px) {
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            nav {
+                justify-content: center;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <h2>TravelEase</h2>
+
+        <div>
+            <a href="/">Home</a>
+            <a href="/destinations">Destinations</a>
+            <a href="/packages">Packages</a>
+            <a href="/hotels">Hotels</a>
+            <a href="/contact">Contact</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div>
+            <h1>Discover New York</h1>
+            <p>Experience the city that never sleeps, famous landmarks and exciting city life.</p>
+        </div>
+    </section>
+
+    <div class="container">
+
+        <section class="section">
+            <h2>About New York</h2>
+
+            <p>
+                New York City is one of the most exciting cities in the world.
+                It is famous for its skyscrapers, entertainment, shopping,
+                museums and cultural diversity.
+            </p>
+
+            <p>
+                From the Statue of Liberty to Times Square and Central Park,
+                New York offers unforgettable experiences for every traveller.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>Top Attractions in New York</h2>
+
+            <div class="attractions">
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1518391846015-55a9cc003b25?w=800"
+                         alt="Statue of Liberty">
+                    <div class="card-content">
+                        <h3>1. Statue of Liberty</h3>
+                        <p>Visit the famous monument that represents freedom and welcomes visitors to New York Harbor.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1534430480872-3498386e7856?w=800"
+                         alt="Times Square">
+                    <div class="card-content">
+                        <h3>2. Times Square</h3>
+                        <p>Experience bright digital billboards, shopping, restaurants and exciting entertainment.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=800"
+                         alt="Central Park">
+                    <div class="card-content">
+                        <h3>3. Central Park</h3>
+                        <p>Relax in this famous green space with beautiful gardens, lakes and walking paths.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1485871981521-5b1fd3805eee?w=800"
+                         alt="Empire State Building">
+                    <div class="card-content">
+                        <h3>4. Empire State Building</h3>
+                        <p>Enjoy impressive views of Manhattan from this iconic skyscraper.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1496588152823-86ff7695e68f?w=800"
+                         alt="Brooklyn Bridge">
+                    <div class="card-content">
+                        <h3>5. Brooklyn Bridge</h3>
+                        <p>Walk across this historic bridge and enjoy beautiful views of the city skyline.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=800"
+                         alt="Rockefeller Center">
+                    <div class="card-content">
+                        <h3>6. Rockefeller Center</h3>
+                        <p>Explore the famous entertainment complex, shops and observation deck.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Best Time to Visit New York</h2>
+
+            <p>
+                April to June and September to November are popular periods
+                to visit New York because of their pleasant weather.
+            </p>
+
+            <p>
+                December is also popular for holiday decorations,
+                winter activities and festive celebrations.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>Estimated Travel Cost</h2>
+
+            <p>Approximate cost per person for a 7-day trip from India.</p>
+
+            <div class="cost-container">
+
+                <div class="cost-card">
+                    <h3>Budget</h3>
+                    <h2>₹1,20,000 – ₹1,60,000</h2>
+                    <p>Per Person</p>
+                </div>
+
+                <div class="cost-card">
+                    <h3>Mid-range</h3>
+                    <h2>₹1,60,000 – ₹2,20,000</h2>
+                    <p>Per Person</p>
+                </div>
+
+                <div class="cost-card">
+                    <h3>Luxury</h3>
+                    <h2>₹2,20,000+</h2>
+                    <p>Per Person</p>
+                </div>
+
+            </div>
+
+            <p>
+                Actual costs depend on flights, accommodation, travel dates,
+                food and activities.
+            </p>
+        </section>
+
+        <div class="buttons">
+            <a href="/register" class="btn">Book Your Trip</a>
+            <a href="/destinations" class="btn">Back to Destinations</a>
+        </div>
+
+    </div>
+
+    <footer>
+        <h3>TravelEase</h3>
+        <p>Your Journey, Our Passion!</p>
+        <p>© 2026 TravelEase. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
