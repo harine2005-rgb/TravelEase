@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Discover Dubai | TravelEase</title>
+
+    <link rel="stylesheet" href="/static/styles.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f8fc;
+            color: #333;
+        }
+
+        /* NAVBAR */
+
+        nav {
+            background: #0077b6;
+            padding: 18px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        nav h2 {
+            color: white;
+            font-size: 27px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 22px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #caf0f8;
+        }
+
+        /* HERO */
+
+        .hero {
+            height: 450px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            overflow: hidden;
+        }
+
+        .hero img {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.48);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 21px;
+        }
+
+        /* MAIN CONTENT */
+
+        .container {
+            max-width: 1150px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .section {
+            background: white;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+        }
+
+        .section h2 {
+            color: #0077b6;
+            margin-bottom: 20px;
+            font-size: 27px;
+        }
+
+        .section p {
+            line-height: 1.8;
+            margin-bottom: 12px;
+        }
+
+        /* ATTRACTION CARDS */
+
+        .attractions {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card h3 {
+            color: #0077b6;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            line-height: 1.7;
+        }
+
+        /* COST CARDS */
+
+        .cost-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .cost-card {
+            background: #e5f6ff;
+            padding: 25px;
+            text-align: center;
+            border-radius: 12px;
+            border-bottom: 4px solid #0077b6;
+        }
+
+        .cost-card h3 {
+            color: #0077b6;
+            margin-bottom: 15px;
+        }
+
+        .cost-card p {
+            font-size: 19px;
+            font-weight: bold;
+        }
+
+        /* BUTTONS */
+
+        .buttons {
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #0077b6;
+            color: white;
+            padding: 14px 25px;
+            margin: 8px;
+            text-decoration: none;
+            border-radius: 7px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #023e8a;
+            transform: translateY(-3px);
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #023e8a;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            line-height: 1.8;
+        }
+
+        @media(max-width: 600px) {
+
+            nav {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 5px;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            .hero p {
+                font-size: 17px;
+            }
+
+            .section {
+                padding: 20px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav>
+
+        <h2>TravelEase</h2>
+
+        <div>
+            <a href="/">Home</a>
+            <a href="/destinations">Destinations</a>
+            <a href="/packages">Packages</a>
+            <a href="/hotels">Hotels</a>
+            <a href="/contact">Contact</a>
+        </div>
+
+    </nav>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero">
+
+        <img
+            src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=1600"
+            alt="Beautiful Dubai skyline">
+
+        <div class="overlay"></div>
+
+        <div class="hero-content">
+
+            <h1>Discover Dubai</h1>
+
+            <p>
+                Experience luxury, modern architecture,
+                desert adventures and unforgettable holidays.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <div class="container">
+
+        <!-- ABOUT -->
+
+        <section class="section">
+
+            <h2>About Dubai</h2>
+
+            <p>
+                Dubai is a famous city in the United Arab Emirates.
+                It is known for its modern skyscrapers, luxury hotels,
+                beautiful beaches, shopping malls and desert adventures.
+            </p>
+
+            <p>
+                Whether you enjoy shopping, sightseeing, adventure
+                activities or luxury experiences, Dubai offers
+                something special for every traveller.
+            </p>
+
+        </section>
+
+
+        <!-- ATTRACTIONS -->
+
+        <section class="section">
+
+            <h2>Top Attractions in Dubai</h2>
+
+            <div class="attractions">
+
+
+                <div class="card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1586500036706-41963de24d8b?w=800"
+                        alt="Burj Khalifa">
+
+                    <div class="card-content">
+
+                        <h3>1. Burj Khalifa</h3>
+
+                        <p>
+                            Visit the world's tallest building and
+                            enjoy spectacular views of Dubai from
+                            its observation decks.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1512632578888-169bbbc64f33?w=800"
+                        alt="Dubai Mall">
+
+                    <div class="card-content">
+
+                        <h3>2. Dubai Mall</h3>
+
+                        <p>
+                            Explore one of the world's largest shopping
+                            destinations with restaurants, entertainment
+                            and exciting attractions.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1518684079-3c830dcef090?w=800"
+                        alt="Palm Jumeirah">
+
+                    <div class="card-content">
+
+                        <h3>3. Palm Jumeirah</h3>
+
+                        <p>
+                            Discover the famous palm-shaped island
+                            with beautiful beaches and luxury resorts.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1514214246283-d427a95c5d2f?w=800"
+                        alt="Dubai Marina">
+
+                    <div class="card-content">
+
+                        <h3>4. Dubai Marina</h3>
+
+                        <p>
+                            Enjoy beautiful waterfront views,
+                            restaurants, luxury yachts and
+                            peaceful evening walks.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1473580044384-7ba9967e16a0?w=800"
+                        alt="Dubai Desert Safari">
+
+                    <div class="card-content">
+
+                        <h3>5. Desert Safari</h3>
+
+                        <p>
+                            Experience exciting desert adventures,
+                            dune bashing, camel rides and
+                            beautiful sunset views.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800"
+                        alt="Jumeirah Beach">
+
+                    <div class="card-content">
+
+                        <h3>6. Jumeirah Beach</h3>
+
+                        <p>
+                            Relax on beautiful sandy beaches,
+                            enjoy water activities and admire
+                            the stunning coastline.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- BEST TIME -->
+
+        <section class="section">
+
+            <h2>Best Time to Visit</h2>
+
+            <p>
+                November to March is generally the best time to visit
+                Dubai. The weather is more comfortable for sightseeing,
+                shopping, outdoor activities and desert adventures.
+            </p>
+
+        </section>
+
+
+        <!-- TRAVEL COST -->
+
+        <section class="section">
+
+            <h2>Estimated Travel Cost</h2>
+
+            <div class="cost-container">
+
+                <div class="cost-card">
+
+                    <h3>Budget</h3>
+
+                    <p>₹60,000 – ₹75,000</p>
+
+                    <span>Per Person</span>
+
+                </div>
+
+
+                <div class="cost-card">
+
+                    <h3>Mid-range</h3>
+
+                    <p>₹75,000 – ₹1,00,000</p>
+
+                    <span>Per Person</span>
+
+                </div>
+
+
+                <div class="cost-card">
+
+                    <h3>Luxury</h3>
+
+                    <p>₹1,00,000+</p>
+
+                    <span>Per Person</span>
+
+                </div>
+
+            </div>
+
+            <br>
+
+            <p>
+                Approximate estimates. Actual costs depend on
+                travel dates, flights, accommodation, food
+                and activities.
+            </p>
+
+        </section>
+
+
+        <!-- BUTTONS -->
+
+        <div class="buttons">
+
+            <a href="/#booking" class="btn">
+                Book Your Trip
+            </a>
+
+            <a href="/destinations" class="btn">
+                Back to Destinations
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h3>TravelEase</h3>
+
+        <p>Your Journey, Our Passion!</p>
+
+        <p>© 2026 TravelEase. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+
+</html>

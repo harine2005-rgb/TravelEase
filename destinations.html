@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Destinations | TravelEase</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f8fc;
+            color: #333;
+        }
+
+        nav {
+            background: #0077b6;
+            padding: 18px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        nav h2 {
+            color: white;
+            font-size: 27px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 8px;
+        }
+
+        .heading {
+            text-align: center;
+            padding: 55px 20px 30px;
+        }
+
+        .heading h1 {
+            color: #0077b6;
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .heading p {
+            color: #666;
+            font-size: 17px;
+        }
+
+        .destination-container {
+            max-width: 1250px;
+            margin: 20px auto 60px;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 25px;
+        }
+
+        .destination-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,.1);
+            transition: .3s;
+        }
+
+        .destination-card:hover {
+            transform: translateY(-7px);
+        }
+
+        .destination-card img {
+            width: 100%;
+            height: 210px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card-content h3 {
+            color: #0077b6;
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+
+        .card-content p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 18px;
+        }
+
+        .explore-btn {
+            display: inline-block;
+            background: #0077b6;
+            color: white;
+            padding: 11px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .explore-btn:hover {
+            background: #023e8a;
+        }
+
+        footer {
+            background: #023e8a;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        footer p {
+            margin-top: 10px;
+        }
+
+        @media(max-width: 600px) {
+            nav {
+                justify-content: center;
+                gap: 12px;
+            }
+
+            .heading h1 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <h2>TravelEase</h2>
+
+        <div>
+            <a href="/">Home</a>
+            <a href="/destinations">Destinations</a>
+            <a href="/packages">Packages</a>
+            <a href="/hotels">Hotels</a>
+            <a href="/contact">Contact</a>
+        </div>
+    </nav>
+
+    <section class="heading">
+        <h1>Explore Beautiful Destinations</h1>
+        <p>Discover amazing places and plan your next unforgettable holiday.</p>
+    </section>
+
+    <section class="destination-container">
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600" alt="Ooty">
+            <div class="card-content">
+                <h3>Ooty</h3>
+                <p>Enjoy beautiful hills, tea gardens and peaceful mountain scenery.</p>
+                <a href="/ooty" class="explore-btn">Explore Ooty</a>
+            </div>
+        </div>
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=600" alt="Switzerland">
+            <div class="card-content">
+                <h3>Switzerland</h3>
+                <p>Discover snowy mountains, beautiful lakes and charming villages.</p>
+                <a href="/switzerland" class="explore-btn">Explore Switzerland</a>
+            </div>
+        </div>
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600" alt="Dubai">
+            <div class="card-content">
+                <h3>Dubai</h3>
+                <p>Experience luxury shopping, desert adventures and modern architecture.</p>
+                <a href="/dubai" class="explore-btn">Explore Dubai</a>
+            </div>
+        </div>
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1528181304800-259b08848526?w=600" alt="Thailand">
+            <div class="card-content">
+                <h3>Thailand</h3>
+                <p>Enjoy tropical beaches, temples and exciting island adventures.</p>
+                <a href="/thailand" class="explore-btn">Explore Thailand</a>
+            </div>
+        </div>
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600" alt="Bali">
+            <div class="card-content">
+                <h3>Bali</h3>
+                <p>Explore tropical beaches, green rice terraces and beautiful temples.</p>
+                <a href="/bali" class="explore-btn">Explore Bali</a>
+            </div>
+        </div>
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?w=600" alt="Japan">
+            <div class="card-content">
+                <h3>Japan</h3>
+                <p>Experience cherry blossoms, traditional temples and modern cities.</p>
+                <a href="/japan" class="explore-btn">Explore Japan</a>
+            </div>
+        </div>
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=600" alt="Maldives">
+            <div class="card-content">
+                <h3>Maldives</h3>
+                <p>Relax on beautiful islands with crystal-clear waters.</p>
+                <a href="/maldives" class="explore-btn">Explore Maldives</a>
+            </div>
+        </div>
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1525625293386-3f8f99389edd?w=600" alt="Singapore">
+            <div class="card-content">
+                <h3>Singapore</h3>
+                <p>Discover modern attractions, gardens and exciting city life.</p>
+                <a href="/singapore" class="explore-btn">Explore Singapore</a>
+            </div>
+        </div>
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1518684079-3c830dcef090?w=600" alt="Abu Dhabi">
+            <div class="card-content">
+                <h3>Abu Dhabi</h3>
+                <p>Explore grand architecture, cultural attractions and desert landscapes.</p>
+                <a href="/abu_dhabi" class="explore-btn">Explore Abu Dhabi</a>
+            </div>
+        </div>
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=600" alt="Italy">
+            <div class="card-content">
+                <h3>Italy</h3>
+                <p>Experience historic cities, beautiful architecture and delicious food.</p>
+                <a href="/italy" class="explore-btn">Explore Italy</a>
+            </div>
+        </div>
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600" alt="France">
+            <div class="card-content">
+                <h3>France</h3>
+                <p>Discover Paris, romantic streets and beautiful landmarks.</p>
+                <a href="/france" class="explore-btn">Explore France</a>
+            </div>
+        </div>
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?w=600" alt="Australia">
+            <div class="card-content">
+                <h3>Australia</h3>
+                <p>Enjoy stunning coastlines, wildlife and famous attractions.</p>
+                <a href="/australia" class="explore-btn">Explore Australia</a>
+            </div>
+        </div>
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1496588152823-86ff7695e68f?w=600" alt="New York">
+            <div class="card-content">
+                <h3>New York</h3>
+                <p>Experience iconic skyscrapers, shopping and city attractions.</p>
+                <a href="/newyork" class="explore-btn">Explore New York</a>
+            </div>
+        </div>
+
+    </section>
+
+    <footer>
+        <h3>TravelEase</h3>
+        <p>Your Journey, Our Passion!</p>
+        <p>© 2026 TravelEase. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
